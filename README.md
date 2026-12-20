@@ -2,9 +2,9 @@
 
 🧠 Computer science student at TUM<br/>
 🤖 Specializing in AI with focus on optimization and scalability<br/>
-🎮 Hobby game developer publishing games on [itch.io](https://florian-briksa.itch.io/glorious-city)<br/>
-🌌 I develop utility projects to make life easier<br/>
-🎶 I compose in my spare time<br/>
+<!-- 🎮 Hobby game developer publishing games on [itch.io](https://florian-briksa.itch.io/glorious-city)<br/> -->
+<!-- 🌌 I develop utility projects to make life easier<br/> -->
+<!-- 🎶 I compose in my spare time<br/> -->
 
 
 # 💻 Tech Stack:
